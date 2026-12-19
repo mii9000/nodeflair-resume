@@ -1,0 +1,10 @@
+{
+  "name": "nodeflair-resume",
+  "version": "1.0.0",
+  "description": "Turn any resume into a sharp, one page, impact first resume through a short conversation, exported as a polished PDF.",
+  "author": {
+    "name": "Mohammed Ibrahim Islam"
+  },
+  "license": "MIT",
+  "keywords": ["resume", "cv", "career", "pdf", "job search"]
+}

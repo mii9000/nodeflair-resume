@@ -1,0 +1,126 @@
+{
+  "name": "Jamie Chen",
+  "page_size": "A4",
+  "contact": [
+    "Canada",
+    "jamie.chen@example.com",
+    "+1 555 010 0199",
+    {
+      "text": "linkedin.com/in/jamie-chen-example",
+      "url": "https://www.linkedin.com/in/jamie-chen-example"
+    },
+    {
+      "text": "github.com/jamiechen-example",
+      "url": "https://github.com/jamiechen-example"
+    }
+  ],
+  "highlights": [
+    "Backend engineer who turns slow, fragile services into fast and dependable ones",
+    "Shipped a real time payments feature used by over 50,000 small businesses",
+    "Writes clear code and clear docs, and makes every on call shift a little quieter"
+  ],
+  "skills": [
+    "Backend Development",
+    "API Design",
+    "Event Driven Architecture",
+    "Performance Tuning",
+    "Testing",
+    "Code Review",
+    "Incident Response",
+    "Java",
+    "Kotlin",
+    "Go",
+    "PostgreSQL",
+    "Redis",
+    "Kafka",
+    "Docker",
+    "AWS",
+    "Terraform",
+    "GitHub Actions"
+  ],
+  "experience": [
+    {
+      "title": "Software Engineer",
+      "company": "Maplecart",
+      "country": "Canada",
+      "start": "2022",
+      "end": "Present",
+      "summary": "Builds checkout and payment services for an ecommerce platform serving small businesses.",
+      "bullets": [
+        "Shipped real time payment status updates with Kafka, adopted by 50,000+ merchants in the first quarter",
+        "Rewrote the order lookup query and added Redis caching, cutting checkout p99 latency from 900 ms to 210 ms"
+      ]
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Tidewater Health",
+      "country": "Canada",
+      "start": "2020",
+      "end": "2022",
+      "summary": "Developed APIs for a patient scheduling product used by clinics.",
+      "bullets": [
+        "Designed a booking API with idempotent retries, eliminating double bookings reported by clinics",
+        "Raised integration test coverage from 35% to 85%, halving production defects per release"
+      ]
+    },
+    {
+      "title": "Junior Software Engineer",
+      "company": "Quillstack",
+      "country": "Canada",
+      "start": "2017",
+      "end": "2020",
+      "summary": "Maintained internal tools for a document management startup.",
+      "bullets": [
+        "Automated nightly data exports with a Go service, saving the support team 10 hours a week",
+        "Containerized 6 legacy services with Docker, reducing new developer setup from 2 days to 2 hours"
+      ]
+    },
+    {
+      "title": "Software Developer Intern",
+      "company": "Brightline Logistics",
+      "country": "Canada",
+      "start": "2016",
+      "end": "2017",
+      "summary": "Supported the route planning team on a fleet tracking web app.",
+      "bullets": [
+        "Built a delivery delay dashboard in React, used daily by 40 dispatchers",
+        "Fixed 25+ long standing bugs in the GPS ingestion service, reducing missing location points by 30%"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BSc in Computer Science",
+      "school": "Example University",
+      "year": "2017",
+      "note": "Dean's List for 3 years; capstone project on distributed caching"
+    }
+  ],
+  "recommendations_url": "https://www.linkedin.com/in/jamie-chen-example/details/recommendations/",
+  "recommendations": [
+    {
+      "quote": "Jamie is the engineer I trust with the hardest bugs. Calm under pressure, thorough, and always leaves the code better than they found it.",
+      "name": "Morgan Ellis",
+      "title": "Engineering Lead",
+      "company": "Maplecart"
+    },
+    {
+      "quote": "Jamie's testing work changed how our whole team ships. Releases went from stressful to routine.",
+      "name": "Riley Novak",
+      "title": "Product Manager",
+      "company": "Tidewater Health"
+    },
+    {
+      "quote": "Jamie onboarded me in my first month and never once made me feel like a question was too basic.",
+      "name": "Avery Brooks",
+      "title": "Software Engineer",
+      "company": "Maplecart"
+    }
+  ],
+  "style": {
+    "font_size_pt": 9.0,
+    "line_height_ratio": 1.5,
+    "block_gap_pt": 7,
+    "min_font_size_pt": 8.0
+  }
+}
